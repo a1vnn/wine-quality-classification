@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,roc_auc
+Dummy (majority),0.792,0.0,0.0,0.0,0.5
+Logistic Regression,0.731,0.423,0.8,0.553,0.825
+Random Forest (tuned),0.802,0.517,0.752,0.612,0.86
+Gradient Boosting (tuned),0.822,0.587,0.491,0.535,0.839
+SVM (RBF) (tuned),0.723,0.416,0.824,0.553,0.841
