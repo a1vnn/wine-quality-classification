@@ -20,5 +20,3 @@ Run both from this folder so the relative `data/`, `figures/` and `results/` pat
 - `data/` - raw files and generated train/test splits
 - `figures/`, `results/` - generated outputs
 
-## Generative AI use
-<!-- TODO: copy your declaration from the report -->
