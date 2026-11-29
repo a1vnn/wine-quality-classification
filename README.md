@@ -20,3 +20,4 @@ Run both from this folder so the relative `data/`, `figures/` and `results/` pat
 - `data/` - raw files and generated train/test splits
 - `figures/`, `results/` - generated outputs
 
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), as stated on the UCI Machine Learning Repository page. This permits sharing and adaptation, including for academic use, with appropriate credit to the creators (Cortez et al., 2009).
